@@ -16,6 +16,12 @@ I am studying Computer Applications at Rai University (expected graduation: 2027
 | Databases | SQL, MySQL, SQLite practice |
 | Security | Networking, web security, defensive scripting |
 
+## Featured project
+
+[CyberSentinel SOC](https://github.com/0xpratikparmar/cyber-sentinel-soc) — browser-local educational mini-SIEM with structured log validation, rule-based detection and alert reporting.
+
+[Explore my portfolio website source](https://github.com/0xpratikparmar/developer-portfolio)
+
 ## Project portfolio
 
 | Repository | Focus |
